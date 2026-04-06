@@ -1,0 +1,102 @@
+[
+    {
+        "id":89, "name": "Farmers Pick", "amt": "299", "shop": "Pizza Hut", "ftype": "Pizza" , "pic": "https://www.app.tutorjoes.in/img/food/89.jpg", "latest": "no"
+    },
+    {
+        "id":124, "name": "Paper Roast Dosa", "amt": "65", "shop": "Sri Saivihar", "ftype": "Veg" , "pic": "https://www.app.tutorjoes.in/img/food/124.jpg", "latest": "no"
+    },
+    {
+        "id":26, "name": "Alfredo Pasta", "amt": "185", "shop": "Lakshmi Food", "ftype": "Veg" , "pic": "https://www.app.tutorjoes.in/img/food/26.jpg", "latest": "no"
+    },
+    {
+        "id":9, "name": "Chicken 65", "amt": "220", "shop": "Salem RR Briyani", "ftype": "Non-Veg" , "pic": "https://www.app.tutorjoes.in/img/food/9.jpg", "latest": "no"
+    },
+    {
+        "id":80, "name": "Momo", "amt": "299", "shop": "Pizza Hut", "ftype": "Pizza" , "pic": "https://www.app.tutorjoes.in/img/food/80.jpg", "latest": "no"
+    },
+    {
+        "id":28, "name": "Orange Juice", "amt": "70", "shop": "Juice mall", "ftype": "Juice" , "pic": "https://www.app.tutorjoes.in/img/food/28.jpg", "latest": "no"
+    },
+    {
+        "id":67, "name": "Milk Halwa", "amt": "77", "shop": "Shri Gupta Sweets", "ftype": "Sweet" , "pic": "https://www.app.tutorjoes.in/img/food/67.jpg", "latest": "no"
+    },
+    {
+        "id":120, "name": "Vegetable soup", "amt": "123", "shop": "Sri Saivihar", "ftype": "Veg" , "pic": "https://www.app.tutorjoes.in/img/food/120.jpg", "latest":"no"
+    },
+  {
+    "id": 121, "name": "Chicken Biryani", "amt": "180", "shop": "Bismi Hotel", "ftype": "Non-Veg", "pic": "https://www.app.tutorjoes.in/img/food/121.jpg", "latest": "no"
+  },
+  {
+    "id": 122, "name": "Paneer Butter Masala", "amt": "150", "shop": "Hotel Saravana", "ftype": "Veg", "pic": "https://www.app.tutorjoes.in/img/food/122.jpg", "latest": "no"
+  },
+  {
+    "id": 123, "name": "Mutton Curry", "amt": "220", "shop": "Sri Annapoorna", "ftype": "Non-Veg", "pic": "https://www.app.tutorjoes.in/img/food/123.jpg", "latest": "no"
+  },
+  {
+    "id": 124, "name": "Veg Fried Rice", "amt": "100", "shop": "Sai Ram Hotel", "ftype": "Veg", "pic": "https://www.app.tutorjoes.in/img/food/124.jpg", "latest": "no"
+  },
+  {
+    "id": 125, "name": "Egg Noodles", "amt": "110", "shop": "Royal Fast Food", "ftype": "Non-Veg", "pic": "https://www.app.tutorjoes.in/img/food/125.jpg", "latest": "no"
+  },
+  {
+    "id": 126, "name": "Masala Dosa", "amt": "70", "shop": "Sri Krishna Bhavan", "ftype": "Veg", "pic": "https://www.app.tutorjoes.in/img/food/126.jpg", "latest": "no"
+  },
+  {
+    "id": 127, "name": "Fish Curry", "amt": "200", "shop": "Coastal Delight", "ftype": "Non-Veg", "pic": "https://www.app.tutorjoes.in/img/food/127.jpg", "latest": "no"
+  },
+  {
+    "id": 128, "name": "Gobi Manchurian", "amt": "90", "shop": "Food Plaza", "ftype": "Veg", "pic": "https://www.app.tutorjoes.in/img/food/128.jpg", "latest": "no"
+  },
+  {
+    "id": 129, "name": "Prawn Fry", "amt": "210", "shop": "Seafood Point", "ftype": "Non-Veg", "pic": "https://www.app.tutorjoes.in/img/food/129.jpg", "latest": "no"
+  },
+  {
+    "id": 130,
+    "name": "Paneer Butter Masala",
+    "amt": "180",
+    "shop": "Veg Delight",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/130.jpg",
+    "latest": "yes"
+  },
+  {
+    "id": 131,
+    "name": "Chicken Biryani",
+    "amt": "250",
+    "shop": "Biryani Corner",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/131.jpg",
+    "latest": "yes"
+  },
+   {
+    "id": 132,
+    "name": "Mutton Curry",
+    "amt": "280",
+    "shop": "Spicy Treat",
+    "ftype": "Non-Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/132.jpg",
+    "latest": "no"
+  },
+  {
+    "id": 133,
+    "name": "Veg Fried Rice",
+    "amt": "140",
+    "shop": "Green Bowl",
+    "ftype": "Veg",
+    "pic": "https://www.app.tutorjoes.in/img/food/133.jpg",
+    "latest": "yes"
+  }
+
+]
+
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
